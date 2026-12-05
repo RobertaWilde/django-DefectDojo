@@ -435,6 +435,15 @@ class Sonarqube_Issue_Transition(models.Model):
         ordering = ("-created", )
 
 
+# Cross-scan fingerprint deduplication ledger (fingerprint / finding-scan
+# observation / status history / merge conflicts). New self-contained module;
+# string FKs keep dojo.cross_dedupe.models free of top-level dojo.models imports.
+from dojo.cross_dedupe.models import (  # noqa: E402 -- re-export
+    Fingerprint,  # noqa: F401 -- re-export
+    FingerprintFinding,  # noqa: F401 -- re-export
+    FingerprintStatusHistory,  # noqa: F401 -- re-export
+    MergeConflict,  # noqa: F401 -- re-export
+)
 from dojo.finding.models import (  # noqa: E402 -- re-export; class-body FKs below reference these
     CWE,  # noqa: F401 -- re-export
     BurpRawRequestResponse,  # noqa: F401 -- re-export

@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid68142",
+  "B": "/home/dev/feedback/uid68142",
+  "sha": "783a9e20984554098e39cbc11791610f6125776a",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "DefectDojo",
+    "repo": "django-DefectDojo",
+    "sha": "783a9e20984554098e39cbc11791610f6125776a"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "django-DefectDojo",
+    "cloneUrl": "https://github.com/RobertaWilde/django-DefectDojo.git"
+  },
+  "at": "2026-12-05T00:18:20.011Z"
+}
